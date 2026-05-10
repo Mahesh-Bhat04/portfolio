@@ -80,7 +80,7 @@ export default function Hero() {
             <FaGithub size={22} />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/mahesh-bhat-8b4960257/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-text-muted hover:text-text transition-colors"
@@ -88,7 +88,7 @@ export default function Hero() {
             <FaLinkedin size={22} />
           </a>
           <a
-            href="mailto:contact@example.com"
+            href="mailto:bhatmahesh0401@gmail.com"
             className="text-text-muted hover:text-text transition-colors"
           >
             <Mail size={22} />

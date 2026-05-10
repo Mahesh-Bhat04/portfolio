@@ -13,7 +13,7 @@ export default function Contact() {
     const data = new FormData(form)
 
     try {
-      const res = await fetch('https://formspree.io/f/your-form-id', {
+      const res = await fetch('https://formspree.io/f/mrejorbp', {
         method: 'POST',
         body: data,
         headers: { Accept: 'application/json' },
@@ -60,7 +60,7 @@ export default function Contact() {
             <div className="p-5 bg-surface border border-border rounded-2xl">
               <Mail size={20} className="text-accent-light mb-3" />
               <h3 className="font-semibold mb-1">Email</h3>
-              <p className="text-sm text-text-muted">contact@example.com</p>
+              <p className="text-sm text-text-muted">bhatmahesh0401@gmail.com</p>
             </div>
 
             <div className="p-5 bg-surface border border-border rounded-2xl">
@@ -76,7 +76,7 @@ export default function Contact() {
                   GitHub
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/mahesh-bhat-8b4960257/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-4 py-2 text-sm text-text-muted hover:text-text border border-border hover:border-border-hover rounded-xl transition-colors"
